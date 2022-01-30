@@ -24,11 +24,14 @@ make BLDSHARED="$TOOL_PREFIX-gcc -shared" CROSS-COMPILE=$TOOL_PREFIX- CROSS_COMP
 sudo make install BLDSHARED="$TOOL_PREFIX-gcc -shared" CROSS-COMPILE=$TOOL_PREFIX- CROSS_COMPILE_TARGET=yes prefix=$HOME/Python-$HOST_ARCH/_install
 ```
 If you have a different path for gcc, change /usr/bin/ to wherever you have it.
+
 If you have a different filename, change HOST_ARCH
 
 When it finishes compiling, the destination folder is $HOME/Python-aarch64-linux-gnu/_install
 
 # Using this with an android device
 Clone the project and replace the python folder with the _install folder
+
 Go to setup.sh and change all the filenames for the executable files to the version of python you chose
+
 Go through the rest of the setup that is on the README
