@@ -3,7 +3,7 @@
 * aarch64 gcc (aarch64-linux-gnu-gcc)
 
 # Compiling
-To compile python, you first need to download python from [python.org](https://python.org/).
+To compile python, you first need to download [python](https://python.org/).
 Then, decompress it, open a terminal inside it, and run this
 
 ```
